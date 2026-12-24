@@ -46,3 +46,5 @@ else:
     save_student(name, age, city)
     print("Məlumat student.json faylına əlavə olundu.")
     print("Python layihəmizə xoş gəlmisiniz!")
+
+print("Salam")
